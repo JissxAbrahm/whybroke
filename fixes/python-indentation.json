@@ -1,0 +1,13 @@
+{
+  "title": "Your indentation doesn't line up",
+  "match": "(?:IndentationError|TabError): ",
+  "example": "IndentationError: unexpected indent",
+  "why": "Python uses indentation to group code. A line has the wrong number of spaces, or mixes tabs with spaces.",
+  "fix": [
+    "Look at the line number just above the error, and the line before it.",
+    "Use 4 spaces for each level, and set your editor to insert spaces for tabs."
+  ],
+  "credits": [
+    "JissxAbrahm"
+  ]
+}

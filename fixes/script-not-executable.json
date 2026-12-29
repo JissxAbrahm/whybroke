@@ -1,0 +1,14 @@
+{
+  "title": "'{1}' isn't allowed to run yet",
+  "match": "(?:bash|zsh): (?:line \\d+: )?(\\./[\\w./-]+): Permission denied",
+  "example": "bash: ./setup.sh: Permission denied",
+  "why": "The file doesn't have permission to run as a program.",
+  "fix": [
+    "If you trust the script, allow it and run it:",
+    "$ chmod +x {1}",
+    "$ {1}"
+  ],
+  "credits": [
+    "JissxAbrahm"
+  ]
+}

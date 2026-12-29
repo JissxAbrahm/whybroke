@@ -1,0 +1,16 @@
+{
+  "title": "Python can't find '{1}'",
+  "match": "ModuleNotFoundError: No module named '([\\w.]+)'",
+  "example": "ModuleNotFoundError: No module named 'requests'",
+  "why": "The package isn't installed for the Python you are running, or your virtual environment isn't active.",
+  "fix": [
+    "Create and activate a virtual environment, then install it:",
+    "$ python3 -m venv .venv",
+    "$ source .venv/bin/activate",
+    "$ pip install {1}",
+    "The install name can differ from the import name. For example, cv2 is opencv-python."
+  ],
+  "credits": [
+    "JissxAbrahm"
+  ]
+}

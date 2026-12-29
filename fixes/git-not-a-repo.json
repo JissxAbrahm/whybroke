@@ -1,0 +1,13 @@
+{
+  "title": "This folder isn't a Git repository",
+  "match": "fatal: not a git repository",
+  "example": "fatal: not a git repository (or any of the parent directories): .git",
+  "why": "Git looks for a hidden .git folder here and in the folders above, and found none.",
+  "fix": [
+    "Go to your project folder with cd. If the project is new, start a repository in it:",
+    "$ git init"
+  ],
+  "credits": [
+    "JissxAbrahm"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "That port is already taken",
+  "match": "[Aa]ddress already in use",
+  "example": "OSError: [Errno 98] Address already in use",
+  "why": "Another program is using the port, often an earlier run of your own server.",
+  "fix": [
+    "See which program is using each port:",
+    "$ ss -ltnp",
+    "Stop that program, or start yours on another port."
+  ],
+  "credits": [
+    "JissxAbrahm"
+  ]
+}

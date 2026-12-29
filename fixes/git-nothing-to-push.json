@@ -1,0 +1,18 @@
+{
+  "title": "There is no '{1}' branch to push yet",
+  "match": "error: src refspec ([\\w./-]+) does not match any",
+  "example": "error: src refspec main does not match any",
+  "why": "Either you haven't made a commit yet, or your branch has another name.",
+  "fix": [
+    "See your branch name and whether you have commits:",
+    "$ git status",
+    "If there are no commits, make one:",
+    "$ git add .",
+    "$ git commit -m \"First commit\"",
+    "If the branch has another name, rename it:",
+    "$ git branch -M {1}"
+  ],
+  "credits": [
+    "JissxAbrahm"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "GitHub has commits you don't have",
+  "match": "! \\[rejected\\]\\s+\\S+ -> ([\\w./-]+) \\((?:fetch first|non-fast-forward)\\)",
+  "example": " ! [rejected]        main -> main (fetch first)",
+  "why": "Someone else pushed, or a file was added on the website. Git stopped you from overwriting it.",
+  "fix": [
+    "Bring those commits in, then push again:",
+    "$ git pull --rebase origin {1}",
+    "$ git push origin {1}",
+    "Avoid --force here. It can delete other people's work."
+  ],
+  "credits": [
+    "JissxAbrahm"
+  ]
+}

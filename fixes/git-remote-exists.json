@@ -1,0 +1,15 @@
+{
+  "title": "A remote named '{1}' is already set",
+  "match": "error: remote ([\\w.-]+) already exists",
+  "example": "error: remote origin already exists.",
+  "why": "The repository already has an address under that name.",
+  "fix": [
+    "See the current address:",
+    "$ git remote -v",
+    "If it is wrong, replace it:",
+    "$ git remote set-url {1} YOUR-REPO-URL"
+  ],
+  "credits": [
+    "JissxAbrahm"
+  ]
+}

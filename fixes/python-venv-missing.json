@@ -1,0 +1,13 @@
+{
+  "title": "The venv package isn't installed",
+  "match": "ensurepip is not\\s+available",
+  "example": "The virtual environment was not created successfully because ensurepip is not\navailable.",
+  "why": "Ubuntu ships venv support as a separate package.",
+  "fix": [
+    "Install it, then create the environment again:",
+    "$ sudo apt install python3-venv"
+  ],
+  "credits": [
+    "JissxAbrahm"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Another program is installing software",
+  "match": "Could not get lock /var/lib/(?:dpkg|apt)/",
+  "example": "E: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 4312 (unattended-upgr)",
+  "why": "Only one installer can run at a time. This is often Ubuntu's automatic update.",
+  "fix": [
+    "Wait a few minutes and try again. To see what is running:",
+    "$ ps aux | grep -E 'apt|dpkg|unattended'",
+    "Don't delete the lock file. That can damage your installed packages."
+  ],
+  "credits": [
+    "JissxAbrahm"
+  ]
+}

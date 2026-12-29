@@ -1,0 +1,15 @@
+{
+  "title": "Ubuntu is protecting its own Python",
+  "match": "error: externally-managed-environment",
+  "example": "error: externally-managed-environment",
+  "why": "Ubuntu's own tools use this Python, so pip won't install packages into it.",
+  "fix": [
+    "Install into a virtual environment instead:",
+    "$ python3 -m venv .venv",
+    "$ source .venv/bin/activate",
+    "Then run your pip install command again."
+  ],
+  "credits": [
+    "JissxAbrahm"
+  ]
+}
