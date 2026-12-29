@@ -1,0 +1,13 @@
+{
+  "title": "Git doesn't know who you are yet",
+  "match": "Please tell me who you are|unable to auto-detect email address",
+  "example": "*** Please tell me who you are.",
+  "why": "Every commit is labelled with a name and email, and yours aren't set.",
+  "fix": [
+    "Set them once, using the email on your GitHub account:",
+    "$ git config --global user.name \"Your Name\"",
+    "$ git config --global user.email \"you@example.com\"",
+    "Then run your commit again."
+  ],
+  "credits": ["JissxAbrahm"]
+}
